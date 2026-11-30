@@ -35,6 +35,8 @@
 - `src/abs_pointer.rs` - uinput absolute-pointer backend.
 - `src/atspi_tree.rs` - accessibility tree, action, and value-setting implementation.
 - `src/windows.rs` - window API re-export.
+- `src/terminal.rs` - `enrich_terminal_windows`: adds terminal process and working-directory context to listed windows.
+- `src/gnome_extension.rs` and `src/identity.rs` - window-targeting setup (writes and enables the GNOME Shell extension), and the build-time identity (extension UUID, DBus service and object path) it uses.
 - `src/windowing/target.rs` and `src/windowing/registry.rs` - window target resolution and backend
   selection.
 - `src/bin/computer-use-linux-cosmic.rs` - COSMIC helper binary.
